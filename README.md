@@ -7,7 +7,6 @@ sdk: static
 pinned: false
 ---
 
-Edit this `README.md` markdown file to author your organization card.
 # Tungsten
 
 **Ultra-lightweight, open-source web utilities built for speed and zero bloat.**
