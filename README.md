@@ -33,7 +33,7 @@ Modern web apps have become bloated—weighed down by heavy frameworks, forced l
 
 ### Core Principles
 
-* **Zero Framework Bloat:** No heavy frameworks. Apps load fast. Offline apps (Calc, Write, OpenPolyglot) run 100% locally in your browser. X-Ray queries public RPCs, with a free cap of 3 token scans and unlimited lookups via your own RPC (BYOK) or the Pro waitlist.
+* **Zero Framework Bloat:** No heavy frameworks. Apps load fast. Offline apps (Calc, Write, OpenPolyglot) run 100% locally in your browser. X-Ray queries public RPCs, with a free cap of 3 token scans per day and unlimited lookups via your own RPC (BYOK) or the Pro waitlist.
 * **100% Open Source:** Transparent code you can inspect, fork, or save offline as standalone HTML.
 * **No Forced Accounts:** Open a tool and start working immediately—no sign-ups or paywalls.
 * **One Suite, One Design:** Shared tokens, 48px top bar, offline status pill, theme toggle and a single JSON backup contract (`{ app: "tungsten-<name>", version: 1, state }`) across every app.
